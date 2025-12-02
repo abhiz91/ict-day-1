@@ -1,0 +1,19 @@
+h3{
+    color: blueviolet;
+    background-color: rgb(42, 147, 165);
+    border: 5px solid;
+    border-color: rgb(255, 0, 0);
+    
+}
+
+table,th,td{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+.itbody
+{
+    background-color: darkorange;
+    border: 8px solid;
+    margin: 40px;
+    padding-right: 30px;
+}
